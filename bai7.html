@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<script>
+  let input = prompt("Hãy nhập dãy số");
+ let arr = input.split(" ");
+ let number = Number(prompt("Nhập số muốn xóa "));
+ for (let i = 0; i < arr.length; i++) {
+        arr[i] = Number(arr[i])
+ }
+ for (let i = 0; i < arr.length; i++) {
+        if (arr[i] === number ) {
+          arr.splice(i, 1);
+          arr.push(0)
+        }
+ }
+console.log(arr)
+</script>
+</body>
+</html>
